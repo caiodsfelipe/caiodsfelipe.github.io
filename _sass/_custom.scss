@@ -33,6 +33,12 @@ html[data-theme="dark"] {
   }
 }
 
+@media (max-width: 575.98px) {
+  .post:has(.profile) .profile.float-left{
+    margin-block: 1rem !important;
+  }
+}
+
 /* 1. Remove outer list-group bullet markers while keeping inner highlight bullets */
 .cv ul.list-group,
 .cv ul.card-text,
