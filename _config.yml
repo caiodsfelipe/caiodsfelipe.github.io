@@ -358,8 +358,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Felipe]
-  first_name: [Caio, C., C. S., Caio dos Santos, C. dos Santos]
+  last_name: [Felipe, dos Santos Felipe]
+  first_name: [Caio, C., Caio dos S, Caio dos S., Caio dos Santos]
 
   style: apa
   locale: en

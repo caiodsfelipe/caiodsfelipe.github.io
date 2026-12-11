@@ -1,40 +1,54 @@
 cv:
   name: Caio dos Santos Felipe
-  location: Porto Alegre, RS, Brazil
+  label: AI Solutions Architect
   email: caiodossantosfelipe@hotmail.com
-  website: https://caiodsfelipe.github.io
+  location: Porto Alegre, RS, Brazil
+  image: ""
+  summary: Solutions Architect with a strong background in software engineering, AI, and cloud infrastructure. Experienced in defining software architectures, analyzing technical requirements, specifying system components and integrations, and producing technical documentation.
+
   social_networks:
     - network: GitHub
       username: caiodsfelipe
+    - network: ORCID
+      username: 0009-0006-8947-1512
     - network: Google Scholar
       username: 1vKtmg8AAAAJ
 
-  sections:
-    Summary:
-      - Solutions Architect with a strong background in software engineering, AI, and cloud infrastructure. Experienced in defining software architectures, analyzing technical requirements, specifying system components and integrations, and producing technical documentation.
+  address:
+    city: Porto Alegre
+    region: RS
+    countryCode: BR
 
+  sections:
     Education:
       - institution: Federal University of Health Sciences of Porto Alegre (UFCSPA)
-        area: Information Technologies and Health Management
-        degree: M.S.
-        start_date: In progress
         location: Porto Alegre, RS, Brazil
+        url: https://www.ufcspa.edu.br/
+        area: Information Technologies and Health Management (PPGTIGSaúde)
+        studyType: Master's Degree
+        start_date: 2026
+        end_date: Present
 
       - institution: Federal University of Health Sciences of Porto Alegre (UFCSPA)
-        area: Biomedical Informatics
-        degree: B.S.
         location: Porto Alegre, RS, Brazil
+        url: https://www.ufcspa.edu.br/
+        area: Biomedical Informatics
+        studyType: Bachelor's Degree
+        start_date: 2020
+        end_date: 2025
 
       - institution: Federal Institute of Education, Science, and Technology of São Paulo (IFSP)
         area: Information Technology
-        degree: IT Technician
+        studyType: IT Technician
+        start_date: 2017
+        end_date: 2019
 
     Experience:
       - company: Wide Labs
         position: Solutions Architect
         location: Porto Alegre, RS, Brazil
         start_date: 2026
-        end_date: present
+        end_date: Present
         highlights:
           - Responsible for defining software and infrastructure architectures, analyzing requirements, specifying components and integrations, preparing technical documentation, and evaluating security, scalability, and performance, while providing technical support to implementation teams.
 
@@ -44,14 +58,14 @@ cv:
         start_date: 2025
         end_date: 2026
         highlights:
-          - Led a cross-functional AI team delivering production-grade medical imaging models, owning the full ML lifecycle from data curation to cloud deployment.
-          - Improved model reliability and deployment consistency through automated CI/CD pipelines and collaborated with product and engineering teams to translate clinical needs into deployable AI solutions.
+          - Led a cross-functional AI team delivering production-grade medical imaging models, owning the full ML lifecycle from data curation to cloud deployment, improving model reliability and deployment consistency through automated CI/CD pipelines.
+          - Collaborated with product and engineering teams to translate clinical needs into deployable AI solutions.
 
       - company: Federal University of Health Sciences of Porto Alegre (UFCSPA)
         position: AI Researcher
         location: Porto Alegre, RS, Brazil
         start_date: 2020
-        end_date: present
+        end_date: Present
 
       - company: AGTI
         position: Full Stack Developer
@@ -65,16 +79,108 @@ cv:
         start_date: 2021
         end_date: 2022
 
+    Publications:
+      - title: "CoronaryAI: A Modular and Auditable Pipeline for Automated Extraction of SYNTAX Score Components from Coronary Angiography"
+        authors:
+          - Caio dos Santos Felipe
+          - Dieine Estela Bernieri Schiavon
+          - Thatiane Alves Pianoschi Alva
+          - Carla Diniz Lopes Becker
+        publisher: Brazilian Conference on Intelligent Systems (BRACIS) / Springer Nature
+        releaseDate: 2026
+        url: https://doi.org/10.1007/978-3-032-39898-7_17
+
+      - title: An Explainable Deep Learning Approach for Frontotemporal Dementia Diagnostic Classification from Structural MRI
+        authors:
+          - Caio dos Santos Felipe
+          - Dieine E. B. Schiavon
+          - Thatiane A. P. Alva
+          - Carla D. L. Becker
+        publisher: Encontro Nacional de Inteligência Artificial e Computacional (ENIAC)
+        releaseDate: 2026
+        url: https://sol.sbc.org.br/index.php/eniac/article/view/46810
+
+      - title: "Coronary Vessel Segmentation: The Case for a DINOv3 ViT Backbone"
+        authors:
+          - Caio dos Santos Felipe
+          - Dieine E. B. Schiavon
+          - Thatiane A. P. Alva
+          - Carla D. L. Becker
+        publisher: Escola Regional de Aprendizado de Máquina e Inteligência Artificial da Região Sul (ERAMIA-RS)
+        releaseDate: 2026
+        url: https://doi.org/10.5753/eramiars.2026.35601
+
+      - title: Detecção de erros em laudos radiológicos com base em regras determinísticas e Large Language Model
+        authors:
+          - Caio dos Santos Felipe
+          - Lucas G. Guedes
+        publisher: Escola Regional de Aprendizado de Máquina e Inteligência Artificial da Região Sul (ERAMIA-RS)
+        releaseDate: 2026
+        url: https://doi.org/10.5753/eramiars.2026.35564
+
+      - title: Comparison between DCGAN and PGGAN in Synthesizing Magnetic Resonance Images of Frontotemporal Dementia
+        authors:
+          - Caio dos Santos Felipe
+          - Dieine Estela Bernieri Schiavon
+          - Thatiane Alves Pianoschi Alva
+          - Carla Diniz Lopes Becker
+        publisher: Revista de la Facultad de Medicina Humana
+        releaseDate: 2025
+        url: https://doi.org/10.25176/rfmh.v25i3.6781
+
+      - title: Generating Synthetic Magnetic Resonance Images for Deep Learning Applications with Limited Labeled Data
+        authors:
+          - Caio dos Santos Felipe
+          - Dieine E. B. Schiavon
+          - Thatiane A. P. Alva
+          - Carla D. L. Becker
+        publisher: Simpósio Brasileiro de Computação Aplicada à Saúde (SBCAS)
+        releaseDate: 2025
+        url: https://doi.org/10.5753/sbcas_estendido.2025.7825
+
+      - title: Evaluation of Progressive Growing GANs for Synthetic Brain MRI Generation in Frontotemporal Dementia
+        authors:
+          - Carla Diniz Lopes Becker
+          - Dieine Estela Bernieri Schiavon
+          - Thatiane Pianoschi
+        publisher: AAIC Neuroscience Next
+        releaseDate: 2025
+
+      - title: Avaliando o impacto de mecanismos de atenção na classificação automática de tumores cerebrais
+        authors:
+          - Caio dos Santos Felipe
+          - Thatiane Alves Pianoschi Alva
+          - Carla Diniz Lopes Becker
+        publisher: Journal of Health Informatics
+        releaseDate: 2024
+        url: https://doi.org/10.59681/2175-4411.v16.iEspecial.2024.1276
+
+      - title: "An Approach in Brain Tumor Classification: The Development of a New Convolutional Neural Network Model"
+        authors:
+          - Caio dos Santos Felipe
+          - Thatiane Alves Pianoschi Alva
+          - Ana Trindade Winck
+          - Carla Diniz Lopes Becker
+        publisher: Encontro Nacional de Inteligência Artificial e Computacional (ENIAC)
+        releaseDate: 2023
+        url: https://doi.org/10.5753/eniac.2023.233530
+
     Skills:
-      - label: Core
-        details: Agentic AI, LLM, Computer Vision, Medical Imaging
-      - label: Programming Languages
-        details: Python, JS
-      - label: Soft Skills
-        details: Self-learning, Adaptability
+      - name: Core
+        icon: fa-solid fa-brain
+        keywords: "Agentic AI, LLM, Computer Vision, Medical Imaging"
+
+      - name: Programming Languages
+        icon: fa-solid fa-code
+        keywords: "Python, JS"
+
+      - name: Soft Skills
+        icon: fa-solid fa-users
+        keywords: "Self-learning, Adaptability"
 
     Languages:
-      - label: Portuguese
-        details: Native
-      - label: English
-        details: Advanced - Proficient in speaking, reading, and writing
+      - name: Portuguese
+        summary: "Native"
+
+      - name: English
+        summary: "Advanced - Proficient in speaking, reading, and writing"
