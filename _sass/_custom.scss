@@ -12,6 +12,16 @@
   }
 }
 
+:root {
+  --global-theme-color: #2563eb;
+  --global-hover-color: #1d4ed8;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #3b82f6;
+  --global-hover-color: #60a5fa;
+}
+
 .post:has(.profile) .post-title {
     font-weight: 300 !important;
 }
