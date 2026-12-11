@@ -12,12 +12,15 @@
   }
 }
 
-.post:has(.profile) .profile.float-left, .post:has(.profile) .post-header {
-    margin: 2rem !important;
-}
-
 .post:has(.profile) .post-title {
     font-weight: 300 !important;
+}
+
+@media (min-width: 576px) {
+  .post:has(.profile) .profile.float-left,
+  .post:has(.profile) .post-header {
+    margin: 2rem !important;
+  }
 }
 
 /* 1. Remove outer list-group bullet markers while keeping inner highlight bullets */
