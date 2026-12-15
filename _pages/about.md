@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: AI Solutions Architect at Wide Labs · M.S. Student at <a href='https://www.ufcspa.edu.br/'>Federal University of Health Sciences of Porto Alegre (UFCSPA)</a>
 

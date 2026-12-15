@@ -22,14 +22,32 @@ html[data-theme="dark"] {
   --global-hover-color: #60a5fa;
 }
 
-.post:has(.profile) .post-title {
+#back-to-top svg {
+    margin: 8px auto 0!important;
+}
+
+.post:has(.profile) .post-title .font-weight-bold,
+#navbar .font-weight-bold {
     font-weight: 300 !important;
+}
+
+.post:has(.publications):not(:has(.profile)) .post-header {
+  display: none;
+}
+
+.post:not(:has(.profile)) h1 {
+    font-size: 1.25rem;
+    font-weight: lighter;
 }
 
 @media (min-width: 576px) {
   .post:has(.profile) .profile.float-left,
   .post:has(.profile) .post-header {
-    margin: 2rem !important;
+    margin: 0 2rem !important;
+  }
+
+  .post:has(.profile) article {
+    margin-top: 2rem !important;
   }
 }
 
